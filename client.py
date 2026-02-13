@@ -6,11 +6,11 @@ import ipaddress
 from tun import TUNInterface
 from session import Session, Role, Phase
 
-SERVER_IP = "192.168.196.135"
+SERVER_IP = "SERVER_IP"
 SERVER_PORT = 5555
 
 TUN_NAME = "tun0"
-TUN_IP = "10.8.0.2/24"
+TUN_IP = "10.8.0.2/24" #TUN IP RANGE
 MTU = 1400
 
 
